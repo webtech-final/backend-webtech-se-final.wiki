@@ -1,9 +1,12 @@
-Welcome to the backend-webtech-final wiki!
+# Welcome to the Tetris-vs Related Repo wiki!
 
 # Related Repo
 https://github.com/webtech-final
+
 https://github.com/webtech-final/frontend-webtech-se-final
+
 https://github.com/webtech-final/backend-webtech-se-final
+
 https://github.com/webtech-final/backend-tetris-websocket
 
 # Product
