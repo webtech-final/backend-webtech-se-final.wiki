@@ -1,5 +1,3 @@
-# Welcome to the Tetris-vs Related Repo wiki!
-
 # Related Repo
 https://github.com/webtech-final
 
